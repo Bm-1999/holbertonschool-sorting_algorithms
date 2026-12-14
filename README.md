@@ -31,4 +31,6 @@ Team project. Introduction to popular sorting algorithms, and using big O notati
 
 ### 3. Quick sort
 
-
+### Done by:
+Lama Althubiani
+Bashayer Aldosari
